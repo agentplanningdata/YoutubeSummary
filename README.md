@@ -34,7 +34,7 @@ graph TD
     B --> C{채널 선택};
     C --> D(최신 영상 정보 추출);
     D --> E(스크립트 추출 및 처리);
-    E --> F(Semantic Chunking 및 VectorDB 저장);
+    E --> F(Recursive Chunking 및 VectorDB 저장);
     F --> G(구간별 요약 생성);
     G --> H{Q&A 준비 완료};
     H --> I(사용자 질문 입력);
